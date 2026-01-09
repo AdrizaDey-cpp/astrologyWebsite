@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF5E1;
+    color: #1E3A8A;
+  }
+  
+  /* Navbar */
+  .navbar {
+    background-color: #1E3A8A;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .navbar ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  .navbar ul li {
+    margin-left: 20px;
+  }
+  
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .fee {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  /* Buttons */
+  .btn {
+    background-color: #1E3A8A;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  /* Content */
+  .content {
+    padding: 40px;
+    text-align: center;
+  }
+  
+  /* Services */
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .card {
+    background-color: white;
+    border: 1px solid #1E3A8A;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    border-radius: 8px;
+  }
+  
+  /* Form */
+  input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .services {
+      flex-direction: column;
+    }
+  }
